@@ -1,4 +1,3 @@
 date_utc,jd,magnitude,fainter_than,band_code,band_name,uncertainty,observer_code,obstype
-2026-11-28T17:50:59Z,2461373.24375,10.0,False,0,Visual,,GKI,1
 2026-11-29T06:58:00Z,2461373.790278,10.1,False,0,Visual,,LEDE,1
 2026-11-29T12:36:59Z,2461374.025694,10.0,False,0,Visual,,BALQ,1
