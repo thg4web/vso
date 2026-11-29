@@ -1,6 +1,3 @@
 date_utc,jd,magnitude,fainter_than,band_code,band_name,uncertainty,observer_code,obstype
-2026-11-28T05:58:58Z,2461372.749288,10.047,False,2,Johnson V,0.029,HMB,2
-2026-11-28T05:59:07Z,2461372.749392,10.058,False,2,Johnson V,0.028,HMB,2
-2026-11-28T06:00:06Z,2461372.750075,8.987,False,4,Cousins R,0.039,HMB,2
-2026-11-28T06:00:16Z,2461372.750191,9.074,False,4,Cousins R,0.041,HMB,2
 2026-11-28T17:50:59Z,2461373.24375,10.0,False,0,Visual,,GKI,1
+2026-11-29T06:58:00Z,2461373.790278,10.1,False,0,Visual,,LEDE,1
