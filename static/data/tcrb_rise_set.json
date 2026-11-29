@@ -1,43 +1,43 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-28",
   "location": {
     "name": "Reference location (US East Coast)"
   },
   "reference_timezone": "America/New_York",
   "reference_tz_abbr": "EST",
-  "computed_at": "2026-11-25T04:01:01.587089+00:00",
+  "computed_at": "2026-11-29T04:01:01.424092+00:00",
   "status": "normal",
-  "rise_utc": "2026-11-24T09:36:32.355134Z",
-  "transit_utc": "2026-11-24T17:00:02.309805Z",
-  "set_utc": "2026-11-25T00:23:32.264476Z",
+  "rise_utc": "2026-11-28T09:20:48.717252Z",
+  "transit_utc": "2026-11-28T16:44:18.671923Z",
+  "set_utc": "2026-11-29T00:07:48.626594Z",
   "transit_altitude_deg": 80.3,
   "visible_hours": 14.8,
-  "astronomical_dusk_utc": "2026-11-24T23:33:14.906907Z",
-  "astronomical_dawn_utc": "2026-11-25T10:31:09.183603Z",
+  "astronomical_dusk_utc": "2026-11-28T23:32:33.844034Z",
+  "astronomical_dawn_utc": "2026-11-29T10:34:24.714234Z",
   "dark_windows_utc": [
     [
-      "2026-11-24T23:33:14.906907Z",
-      "2026-11-25T00:23:32.264476Z"
+      "2026-11-28T23:32:33.844034Z",
+      "2026-11-29T00:07:48.626594Z"
     ],
     [
-      "2026-11-25T09:32:36.445694Z",
-      "2026-11-25T10:31:09.183603Z"
+      "2026-11-29T09:16:52.807812Z",
+      "2026-11-29T10:34:24.714234Z"
     ]
   ],
-  "dark_visible_hours": 1.8,
+  "dark_visible_hours": 1.9,
   "previous_night": {
-    "astronomical_dusk_utc": "2026-11-23T23:33:29.628592Z",
-    "astronomical_dawn_utc": "2026-11-24T10:30:19.519453Z",
+    "astronomical_dusk_utc": "2026-11-27T23:32:41.440932Z",
+    "astronomical_dawn_utc": "2026-11-28T10:33:36.361969Z",
     "dark_windows_utc": [
       [
-        "2026-11-23T23:33:29.628592Z",
-        "2026-11-24T00:27:28.173916Z"
+        "2026-11-27T23:32:41.440932Z",
+        "2026-11-28T00:11:44.536034Z"
       ],
       [
-        "2026-11-24T09:36:32.355134Z",
-        "2026-11-24T10:30:19.519453Z"
+        "2026-11-28T09:20:48.717252Z",
+        "2026-11-28T10:33:36.361969Z"
       ]
     ],
-    "dark_visible_hours": 1.8
+    "dark_visible_hours": 1.9
   }
 }
