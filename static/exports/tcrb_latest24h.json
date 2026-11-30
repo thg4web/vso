@@ -1,10 +1,10 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-11-29T22:13:01Z",
+  "exported_at": "2026-11-30T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-11-28T22:13:01Z",
-  "window_end_utc": "2026-11-29T22:13:01Z",
-  "count": 2,
+  "window_start_utc": "2026-11-29T04:13:01Z",
+  "window_end_utc": "2026-11-30T04:13:01Z",
+  "count": 4,
   "observations": [
     {
       "date_utc": "2026-11-29T06:58:00Z",
@@ -16,6 +16,28 @@
       "uncertainty": null,
       "observer_code": "LEDE",
       "obstype": "1"
+    },
+    {
+      "date_utc": "2026-11-29T12:12:00Z",
+      "jd": 2461374.00834,
+      "magnitude": 9.697,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.003",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-11-29T12:13:14Z",
+      "jd": 2461374.00919,
+      "magnitude": 9.68,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.003",
+      "observer_code": "SKA",
+      "obstype": "2"
     },
     {
       "date_utc": "2026-11-29T12:36:59Z",
