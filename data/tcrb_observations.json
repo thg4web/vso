@@ -3820,16 +3820,17 @@
     "citation": "American Association of Variable Star Observers (AAVSO). (2026). AAVSO International Database."
   },
   "schema_version": 2,
-  "fetched_at": "2026-12-03T16:13:01Z",
+  "fetched_at": "2026-12-03T22:13:01Z",
   "current": {
-    "computed_at": "2026-12-03T16:13:01Z",
+    "computed_at": "2026-12-03T22:13:01Z",
     "value": 10.2,
     "band": "visual",
-    "mode": "trailing_24h",
-    "window_hours": 24,
+    "mode": "last_available",
+    "window_hours": null,
     "n_obs": 1,
     "n_observers": 1,
-    "newest_obs_utc": "2026-12-02T17:53:59Z"
+    "newest_obs_utc": null,
+    "as_of_date": "2026-12-02"
   },
   "nova": {
     "level": "none",
