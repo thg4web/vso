@@ -1,9 +1,21 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-04T04:13:01Z",
+  "exported_at": "2026-12-04T10:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-03T04:13:01Z",
-  "window_end_utc": "2026-12-04T04:13:01Z",
-  "count": 0,
-  "observations": []
+  "window_start_utc": "2026-12-03T10:13:01Z",
+  "window_end_utc": "2026-12-04T10:13:01Z",
+  "count": 1,
+  "observations": [
+    {
+      "date_utc": "2026-12-04T02:08:30Z",
+      "jd": 2461378.58924,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.17",
+      "observer_code": "OAR",
+      "obstype": "2"
+    }
+  ]
 }
