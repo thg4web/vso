@@ -1,10 +1,10 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-04T10:13:01Z",
+  "exported_at": "2026-12-04T16:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-03T10:13:01Z",
-  "window_end_utc": "2026-12-04T10:13:01Z",
-  "count": 1,
+  "window_start_utc": "2026-12-03T16:13:01Z",
+  "window_end_utc": "2026-12-04T16:13:01Z",
+  "count": 3,
   "observations": [
     {
       "date_utc": "2026-12-04T02:08:30Z",
@@ -15,6 +15,28 @@
       "band_name": "Tri-Color Green",
       "uncertainty": "0.17",
       "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-04T11:53:47Z",
+      "jd": 2461378.99569,
+      "magnitude": 9.788,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.003",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-04T11:54:52Z",
+      "jd": 2461378.99644,
+      "magnitude": 9.799,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.003",
+      "observer_code": "SKA",
       "obstype": "2"
     }
   ]
