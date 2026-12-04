@@ -1,21 +1,9 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-03T22:13:01Z",
+  "exported_at": "2026-12-04T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-02T22:13:01Z",
-  "window_end_utc": "2026-12-03T22:13:01Z",
-  "count": 1,
-  "observations": [
-    {
-      "date_utc": "2026-12-02T22:36:59Z",
-      "jd": 2461377.442361,
-      "magnitude": 5.0,
-      "fainter_than": true,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "TRIB",
-      "obstype": "1"
-    }
-  ]
+  "window_start_utc": "2026-12-03T04:13:01Z",
+  "window_end_utc": "2026-12-04T04:13:01Z",
+  "count": 0,
+  "observations": []
 }
