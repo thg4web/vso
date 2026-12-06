@@ -1,2 +1,9 @@
 date_utc,jd,magnitude,fainter_than,band_code,band_name,uncertainty,observer_code,obstype
+2026-12-05T15:08:47Z,2461380.13111,7.1,True,51,Tri-Color Green,0.12,OAR,2
+2026-12-05T15:19:21Z,2461380.13844,7.1,True,51,Tri-Color Green,0.2,OAR,2
+2026-12-05T15:59:28Z,2461380.1663,7.1,True,51,Tri-Color Green,0.18,OAR,2
+2026-12-05T17:59:47Z,2461380.24985,7.1,True,51,Tri-Color Green,0.22,OAR,2
+2026-12-05T18:08:13Z,2461380.25571,7.1,True,51,Tri-Color Green,0.39,OAR,2
 2026-12-05T18:11:59Z,2461380.258333,9.3,True,0,Visual,,GKI,1
+2026-12-06T02:09:35Z,2461380.59,4.9,True,0,Visual,,MQA,1
+2026-12-06T06:21:27Z,2461380.764907,10.003,False,2,Johnson V,0.016,DFS,2
