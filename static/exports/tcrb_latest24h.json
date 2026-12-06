@@ -1,44 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-06T16:13:01Z",
+  "exported_at": "2026-12-06T22:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-05T16:13:01Z",
-  "window_end_utc": "2026-12-06T16:13:01Z",
-  "count": 11,
+  "window_start_utc": "2026-12-05T22:13:01Z",
+  "window_end_utc": "2026-12-06T22:13:01Z",
+  "count": 9,
   "observations": [
-    {
-      "date_utc": "2026-12-05T17:59:47Z",
-      "jd": 2461380.24985,
-      "magnitude": 7.1,
-      "fainter_than": true,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.22",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-05T18:08:13Z",
-      "jd": 2461380.25571,
-      "magnitude": 7.1,
-      "fainter_than": true,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.39",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-05T18:11:59Z",
-      "jd": 2461380.258333,
-      "magnitude": 9.3,
-      "fainter_than": true,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "GKI",
-      "obstype": "1"
-    },
     {
       "date_utc": "2026-12-06T02:09:35Z",
       "jd": 2461380.59,
@@ -60,6 +27,17 @@
       "uncertainty": "0.016",
       "observer_code": "DFS",
       "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-06T12:24:30Z",
+      "jd": 2461381.017025,
+      "magnitude": 10.0,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.1",
+      "observer_code": "CNOC",
+      "obstype": "6"
     },
     {
       "date_utc": "2026-12-06T12:24:59Z",
