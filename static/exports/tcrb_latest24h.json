@@ -1,22 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-06T22:13:01Z",
+  "exported_at": "2026-12-07T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-05T22:13:01Z",
-  "window_end_utc": "2026-12-06T22:13:01Z",
-  "count": 9,
+  "window_start_utc": "2026-12-06T04:13:01Z",
+  "window_end_utc": "2026-12-07T04:13:01Z",
+  "count": 8,
   "observations": [
-    {
-      "date_utc": "2026-12-06T02:09:35Z",
-      "jd": 2461380.59,
-      "magnitude": 4.9,
-      "fainter_than": true,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "MQA",
-      "obstype": "1"
-    },
     {
       "date_utc": "2026-12-06T06:21:27Z",
       "jd": 2461380.764907,
