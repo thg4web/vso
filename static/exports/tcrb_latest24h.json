@@ -1,143 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-07T10:13:01Z",
+  "exported_at": "2026-12-07T16:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-06T10:13:01Z",
-  "window_end_utc": "2026-12-07T10:13:01Z",
-  "count": 16,
+  "window_start_utc": "2026-12-06T16:13:01Z",
+  "window_end_utc": "2026-12-07T16:13:01Z",
+  "count": 5,
   "observations": [
-    {
-      "date_utc": "2026-12-06T12:24:30Z",
-      "jd": 2461381.017025,
-      "magnitude": 10.0,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.1",
-      "observer_code": "CNOC",
-      "obstype": "6"
-    },
-    {
-      "date_utc": "2026-12-06T12:24:59Z",
-      "jd": 2461381.017361,
-      "magnitude": 10.4,
-      "fainter_than": false,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "BALQ",
-      "obstype": "1"
-    },
-    {
-      "date_utc": "2026-12-06T15:10:01Z",
-      "jd": 2461381.13196,
-      "magnitude": 7.1,
-      "fainter_than": true,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.11",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:18:20Z",
-      "jd": 2461381.13774,
-      "magnitude": 7.1,
-      "fainter_than": true,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.09",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:28:54Z",
-      "jd": 2461381.14508,
-      "magnitude": 7.1,
-      "fainter_than": true,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.12",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:32:47Z",
-      "jd": 2461381.14777,
-      "magnitude": 10.128,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.004",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:33:36Z",
-      "jd": 2461381.14834,
-      "magnitude": 10.133,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.004",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:34:31Z",
-      "jd": 2461381.14897,
-      "magnitude": 9.146,
-      "fainter_than": false,
-      "band_code": "4",
-      "band_name": "Cousins R",
-      "uncertainty": "0.002",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:35:19Z",
-      "jd": 2461381.14953,
-      "magnitude": 7.374,
-      "fainter_than": false,
-      "band_code": "5",
-      "band_name": "Cousins I",
-      "uncertainty": "0.006",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:36:21Z",
-      "jd": 2461381.15025,
-      "magnitude": 11.49,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.009",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:39:28Z",
-      "jd": 2461381.15241,
-      "magnitude": 7.1,
-      "fainter_than": true,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.11",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-06T15:58:27Z",
-      "jd": 2461381.1656,
-      "magnitude": 7.1,
-      "fainter_than": true,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.14",
-      "observer_code": "OAR",
-      "obstype": "2"
-    },
     {
       "date_utc": "2026-12-06T17:58:47Z",
       "jd": 2461381.24916,
@@ -181,6 +49,17 @@
       "uncertainty": "0.19",
       "observer_code": "OAR",
       "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-07T12:33:59Z",
+      "jd": 2461382.023611,
+      "magnitude": 10.3,
+      "fainter_than": false,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "BALQ",
+      "obstype": "1"
     }
   ]
 }
