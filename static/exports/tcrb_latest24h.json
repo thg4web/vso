@@ -1,22 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-07T04:13:01Z",
+  "exported_at": "2026-12-07T10:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-06T04:13:01Z",
-  "window_end_utc": "2026-12-07T04:13:01Z",
-  "count": 8,
+  "window_start_utc": "2026-12-06T10:13:01Z",
+  "window_end_utc": "2026-12-07T10:13:01Z",
+  "count": 16,
   "observations": [
-    {
-      "date_utc": "2026-12-06T06:21:27Z",
-      "jd": 2461380.764907,
-      "magnitude": 10.003,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.016",
-      "observer_code": "DFS",
-      "obstype": "2"
-    },
     {
       "date_utc": "2026-12-06T12:24:30Z",
       "jd": 2461381.017025,
@@ -38,6 +27,39 @@
       "uncertainty": null,
       "observer_code": "BALQ",
       "obstype": "1"
+    },
+    {
+      "date_utc": "2026-12-06T15:10:01Z",
+      "jd": 2461381.13196,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.11",
+      "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-06T15:18:20Z",
+      "jd": 2461381.13774,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.09",
+      "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-06T15:28:54Z",
+      "jd": 2461381.14508,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.12",
+      "observer_code": "OAR",
+      "obstype": "2"
     },
     {
       "date_utc": "2026-12-06T15:32:47Z",
@@ -91,6 +113,72 @@
       "band_code": "3",
       "band_name": "Johnson B",
       "uncertainty": "0.009",
+      "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-06T15:39:28Z",
+      "jd": 2461381.15241,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.11",
+      "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-06T15:58:27Z",
+      "jd": 2461381.1656,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.14",
+      "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-06T17:58:47Z",
+      "jd": 2461381.24916,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.22",
+      "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-06T18:09:19Z",
+      "jd": 2461381.25648,
+      "magnitude": 7.1,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.23",
+      "observer_code": "OAR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-07T03:18:43Z",
+      "jd": 2461381.638,
+      "magnitude": 4.9,
+      "fainter_than": true,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "MQA",
+      "obstype": "1"
+    },
+    {
+      "date_utc": "2026-12-07T04:29:57Z",
+      "jd": 2461381.68747,
+      "magnitude": 5.0,
+      "fainter_than": true,
+      "band_code": "51",
+      "band_name": "Tri-Color Green",
+      "uncertainty": "0.19",
       "observer_code": "OAR",
       "obstype": "2"
     }
