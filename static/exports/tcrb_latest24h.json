@@ -1,22 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-07T22:13:01Z",
+  "exported_at": "2026-12-08T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-06T22:13:01Z",
-  "window_end_utc": "2026-12-07T22:13:01Z",
+  "window_start_utc": "2026-12-07T04:13:01Z",
+  "window_end_utc": "2026-12-08T04:13:01Z",
   "count": 3,
   "observations": [
-    {
-      "date_utc": "2026-12-07T03:18:43Z",
-      "jd": 2461381.638,
-      "magnitude": 4.9,
-      "fainter_than": true,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "MQA",
-      "obstype": "1"
-    },
     {
       "date_utc": "2026-12-07T04:29:57Z",
       "jd": 2461381.68747,
@@ -38,6 +27,17 @@
       "uncertainty": null,
       "observer_code": "BALQ",
       "obstype": "1"
+    },
+    {
+      "date_utc": "2026-12-07T13:06:36Z",
+      "jd": 2461382.04625,
+      "magnitude": 10.1,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.1",
+      "observer_code": "CNOC",
+      "obstype": "6"
     }
   ]
 }
