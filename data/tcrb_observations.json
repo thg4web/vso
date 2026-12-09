@@ -3880,10 +3880,10 @@
     },
     {
       "date": "2026-12-09",
-      "mag": 10.4,
+      "mag": 10.35,
       "band": "visual",
-      "n": 1,
-      "observers": 1
+      "n": 3,
+      "observers": 2
     }
   ],
   "backfill": {
@@ -3904,9 +3904,9 @@
     "citation": "American Association of Variable Star Observers (AAVSO). (2026). AAVSO International Database."
   },
   "schema_version": 2,
-  "fetched_at": "2026-12-09T10:13:01Z",
+  "fetched_at": "2026-12-09T16:13:01Z",
   "current": {
-    "computed_at": "2026-12-09T10:13:01Z",
+    "computed_at": "2026-12-09T16:13:01Z",
     "value": 10.105,
     "band": "V",
     "mode": "trailing_24h",
