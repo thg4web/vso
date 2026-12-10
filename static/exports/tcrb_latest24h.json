@@ -1,10 +1,10 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-10T16:13:01Z",
+  "exported_at": "2026-12-10T22:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-09T16:13:01Z",
-  "window_end_utc": "2026-12-10T16:13:01Z",
-  "count": 24,
+  "window_start_utc": "2026-12-09T22:13:01Z",
+  "window_end_utc": "2026-12-10T22:13:01Z",
+  "count": 33,
   "observations": [
     {
       "date_utc": "2026-12-10T06:12:46Z",
@@ -37,6 +37,105 @@
       "band_name": "Unfiltered (V zeropoint)",
       "uncertainty": "0.003",
       "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:52:10Z",
+      "jd": 2461384.9945713,
+      "magnitude": 10.2232,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0005",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:53:10Z",
+      "jd": 2461384.99526595,
+      "magnitude": 10.2156,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0005",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:54:04Z",
+      "jd": 2461384.99588922,
+      "magnitude": 10.21,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0004",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:55:01Z",
+      "jd": 2461384.99654814,
+      "magnitude": 11.5945,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0015",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:55:01Z",
+      "jd": 2461384.99654814,
+      "magnitude": 11.5945,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0015",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:55:55Z",
+      "jd": 2461384.99717522,
+      "magnitude": 11.5844,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0014",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:55:55Z",
+      "jd": 2461384.99717522,
+      "magnitude": 11.5844,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0014",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:56:49Z",
+      "jd": 2461384.99779212,
+      "magnitude": 11.5858,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0014",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-10T11:56:49Z",
+      "jd": 2461384.99779212,
+      "magnitude": 11.5858,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0014",
+      "observer_code": "WGR",
       "obstype": "2"
     },
     {
