@@ -1,0 +1,76 @@
+{
+  "star": "T CrB",
+  "exported_at": "2026-12-12T16:13:01Z",
+  "window_hours": 24,
+  "window_start_utc": "2026-12-11T16:13:01Z",
+  "window_end_utc": "2026-12-12T16:13:01Z",
+  "count": 6,
+  "observations": [
+    {
+      "date_utc": "2026-12-12T06:23:36Z",
+      "jd": 2461386.766389,
+      "magnitude": 10.15,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.012",
+      "observer_code": "DFS",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-12T06:53:00Z",
+      "jd": 2461386.786806,
+      "magnitude": 10.3,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": null,
+      "observer_code": "WKL",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-12T11:21:59Z",
+      "jd": 2461386.973611,
+      "magnitude": 10.2,
+      "fainter_than": false,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "BALQ",
+      "obstype": "1"
+    },
+    {
+      "date_utc": "2026-12-12T11:22:56Z",
+      "jd": 2461386.97427,
+      "magnitude": 9.835,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.003",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-12T11:23:57Z",
+      "jd": 2461386.97497,
+      "magnitude": 9.853,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.003",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-12T13:05:00Z",
+      "jd": 2461387.045139,
+      "magnitude": 10.0,
+      "fainter_than": false,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "BALQ",
+      "obstype": "1"
+    }
+  ]
+}
