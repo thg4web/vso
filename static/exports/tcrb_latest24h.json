@@ -1,10 +1,10 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-14T22:13:01Z",
+  "exported_at": "2026-12-15T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-13T22:13:01Z",
-  "window_end_utc": "2026-12-14T22:13:01Z",
-  "count": 18,
+  "window_start_utc": "2026-12-14T04:13:01Z",
+  "window_end_utc": "2026-12-15T04:13:01Z",
+  "count": 24,
   "observations": [
     {
       "date_utc": "2026-12-14T06:23:41Z",
@@ -15,6 +15,72 @@
       "band_name": "Johnson V",
       "uncertainty": "0.01",
       "observer_code": "DFS",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-14T11:25:18Z",
+      "jd": 2461388.97591156,
+      "magnitude": 10.2964,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0002",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-14T11:26:11Z",
+      "jd": 2461388.97652696,
+      "magnitude": 10.2924,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0002",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-14T11:27:07Z",
+      "jd": 2461388.97716597,
+      "magnitude": 10.291,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0002",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-14T11:28:11Z",
+      "jd": 2461388.97791447,
+      "magnitude": 11.7318,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0009",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-14T11:29:05Z",
+      "jd": 2461388.97853079,
+      "magnitude": 11.7363,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0009",
+      "observer_code": "WGR",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-14T11:29:58Z",
+      "jd": 2461388.9791463,
+      "magnitude": 11.7375,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0009",
+      "observer_code": "WGR",
       "obstype": "2"
     },
     {
