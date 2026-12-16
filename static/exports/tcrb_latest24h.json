@@ -1,88 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-16T04:13:01Z",
+  "exported_at": "2026-12-16T10:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-15T04:13:01Z",
-  "window_end_utc": "2026-12-16T04:13:01Z",
-  "count": 32,
+  "window_start_utc": "2026-12-15T10:13:01Z",
+  "window_end_utc": "2026-12-16T10:13:01Z",
+  "count": 25,
   "observations": [
-    {
-      "date_utc": "2026-12-15T05:37:31Z",
-      "jd": 2461389.73439803,
-      "magnitude": 11.72,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.0023",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-15T05:38:43Z",
-      "jd": 2461389.73522186,
-      "magnitude": 11.7338,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.0023",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-15T05:39:53Z",
-      "jd": 2461389.73604074,
-      "magnitude": 11.7214,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.0023",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-15T05:41:07Z",
-      "jd": 2461389.73689676,
-      "magnitude": 10.2786,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0005",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-15T05:42:19Z",
-      "jd": 2461389.73772106,
-      "magnitude": 10.2799,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0005",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-15T05:43:04Z",
-      "jd": 2461389.73824789,
-      "magnitude": 10.2774,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0019",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-15T05:48:23Z",
-      "jd": 2461389.74193588,
-      "magnitude": 13.0751,
-      "fainter_than": false,
-      "band_code": "40",
-      "band_name": "code 40",
-      "uncertainty": "0.0142",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
     {
       "date_utc": "2026-12-15T11:22:42Z",
       "jd": 2461389.97410867,
