@@ -1,10 +1,10 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-16T22:13:01Z",
+  "exported_at": "2026-12-17T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-15T22:13:01Z",
-  "window_end_utc": "2026-12-16T22:13:01Z",
-  "count": 14,
+  "window_start_utc": "2026-12-16T04:13:01Z",
+  "window_end_utc": "2026-12-17T04:13:01Z",
+  "count": 29,
   "observations": [
     {
       "date_utc": "2026-12-16T06:47:59Z",
@@ -159,6 +159,171 @@
       "uncertainty": "0.0162",
       "observer_code": "KMI",
       "obstype": "6"
+    },
+    {
+      "date_utc": "2026-12-16T13:42:04Z",
+      "jd": 2461391.070891,
+      "magnitude": 11.768,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.01",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:42:36Z",
+      "jd": 2461391.07125,
+      "magnitude": 11.71,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:43:03Z",
+      "jd": 2461391.071574,
+      "magnitude": 11.78,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:43:33Z",
+      "jd": 2461391.07191,
+      "magnitude": 11.786,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:44:01Z",
+      "jd": 2461391.072245,
+      "magnitude": 11.763,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:44:29Z",
+      "jd": 2461391.072569,
+      "magnitude": 11.763,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.01",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:44:58Z",
+      "jd": 2461391.072905,
+      "magnitude": 11.747,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:45:28Z",
+      "jd": 2461391.073241,
+      "magnitude": 11.761,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:45:56Z",
+      "jd": 2461391.073576,
+      "magnitude": 11.695,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:46:24Z",
+      "jd": 2461391.0739,
+      "magnitude": 11.732,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:46:53Z",
+      "jd": 2461391.074236,
+      "magnitude": 11.756,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.01",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:47:23Z",
+      "jd": 2461391.074572,
+      "magnitude": 11.778,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.01",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:47:51Z",
+      "jd": 2461391.074896,
+      "magnitude": 11.77,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.009",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:48:19Z",
+      "jd": 2461391.075231,
+      "magnitude": 11.777,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.01",
+      "observer_code": "CCHD",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-16T13:48:48Z",
+      "jd": 2461391.075556,
+      "magnitude": 11.812,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.01",
+      "observer_code": "CCHD",
+      "obstype": "2"
     }
   ]
 }
