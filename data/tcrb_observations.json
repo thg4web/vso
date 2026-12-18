@@ -1,6 +1,6 @@
 {
   "note": "Historical eruption dates (1866, 1946) are real record. Everything else is real AAVSO data. 2026-07-01 to 2026-10-09 was backfilled from an AAVSO International Database export supplied by Aaron. Recent days come from a full AAVSO pull of yesterday and today every cycle (scripts/update_data.py); each day's value is the median of per-observer means.",
-  "fetched_through": "2026-12-17",
+  "fetched_through": "2026-12-18",
   "earliest_covered": "2026-07-01",
   "days_covered": 164,
   "points": [
@@ -4069,9 +4069,9 @@
     },
     {
       "date": "2026-12-17",
-      "mag": 11.76,
+      "mag": 11.761,
       "band": "B",
-      "n": 6,
+      "n": 9,
       "observers": 2
     },
     {
@@ -4083,9 +4083,9 @@
     },
     {
       "date": "2026-12-17",
-      "mag": 10.298,
+      "mag": 10.309,
       "band": "V",
-      "n": 8,
+      "n": 11,
       "observers": 3
     },
     {
@@ -4114,14 +4114,14 @@
     "citation": "American Association of Variable Star Observers (AAVSO). (2026). AAVSO International Database."
   },
   "schema_version": 2,
-  "fetched_at": "2026-12-17T22:13:01Z",
+  "fetched_at": "2026-12-18T04:13:01Z",
   "current": {
-    "computed_at": "2026-12-17T22:13:01Z",
-    "value": 10.298,
+    "computed_at": "2026-12-18T04:13:01Z",
+    "value": 10.309,
     "band": "V",
     "mode": "trailing_24h",
     "window_hours": 24,
-    "n_obs": 8,
+    "n_obs": 11,
     "n_observers": 3,
     "newest_obs_utc": "2026-12-17T12:28:59Z"
   },
