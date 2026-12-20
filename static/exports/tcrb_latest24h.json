@@ -1,9 +1,9 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-19T22:13:01Z",
+  "exported_at": "2026-12-20T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-18T22:13:01Z",
-  "window_end_utc": "2026-12-19T22:13:01Z",
+  "window_start_utc": "2026-12-19T04:13:01Z",
+  "window_end_utc": "2026-12-20T04:13:01Z",
   "count": 31,
   "observations": [
     {
