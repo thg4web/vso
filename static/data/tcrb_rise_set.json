@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "location": {
     "name": "Reference location (US East Coast)"
   },
   "reference_timezone": "America/New_York",
   "reference_tz_abbr": "EST",
-  "computed_at": "2026-12-21T04:01:01.788235+00:00",
+  "computed_at": "2026-12-22T04:01:01.122964+00:00",
   "status": "normal",
-  "rise_utc": "2026-12-20T07:54:18.708901Z",
-  "transit_utc": "2026-12-20T15:17:48.663572Z",
-  "set_utc": "2026-12-20T22:41:18.618243Z",
+  "rise_utc": "2026-12-21T07:50:22.799430Z",
+  "transit_utc": "2026-12-21T15:13:52.754101Z",
+  "set_utc": "2026-12-21T22:37:22.708772Z",
   "transit_altitude_deg": 80.3,
   "visible_hours": 14.8,
-  "astronomical_dusk_utc": "2026-12-20T23:36:53.194633Z",
-  "astronomical_dawn_utc": "2026-12-21T10:49:21.622252Z",
+  "astronomical_dusk_utc": "2026-12-21T23:37:22.521528Z",
+  "astronomical_dawn_utc": "2026-12-22T10:49:51.359494Z",
   "dark_windows_utc": [
     [
-      "2026-12-21T07:50:22.799461Z",
-      "2026-12-21T10:49:21.622252Z"
+      "2026-12-22T07:46:26.889990Z",
+      "2026-12-22T10:49:51.359494Z"
     ]
   ],
-  "dark_visible_hours": 3.0,
+  "dark_visible_hours": 3.1,
   "previous_night": {
-    "astronomical_dusk_utc": "2026-12-19T23:36:25.202893Z",
-    "astronomical_dawn_utc": "2026-12-20T10:48:50.665736Z",
+    "astronomical_dusk_utc": "2026-12-20T23:36:53.194633Z",
+    "astronomical_dawn_utc": "2026-12-21T10:49:21.622252Z",
     "dark_windows_utc": [
       [
-        "2026-12-20T07:54:18.708901Z",
-        "2026-12-20T10:48:50.665736Z"
+        "2026-12-21T07:50:22.799430Z",
+        "2026-12-21T10:49:21.622252Z"
       ]
     ],
-    "dark_visible_hours": 2.9
+    "dark_visible_hours": 3.0
   }
 }
