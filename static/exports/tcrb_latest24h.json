@@ -1,10 +1,10 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-23T16:13:01Z",
+  "exported_at": "2026-12-23T22:13:02Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-22T16:13:01Z",
-  "window_end_utc": "2026-12-23T16:13:01Z",
-  "count": 8,
+  "window_start_utc": "2026-12-22T22:13:02Z",
+  "window_end_utc": "2026-12-23T22:13:02Z",
+  "count": 13,
   "observations": [
     {
       "date_utc": "2026-12-23T05:32:00Z",
@@ -81,6 +81,61 @@
       "band_name": "Unfiltered (V zeropoint)",
       "uncertainty": "0.003",
       "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:49:39Z",
+      "jd": 2461398.03448,
+      "magnitude": 11.732,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.015",
+      "observer_code": "SRIC",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:50:33Z",
+      "jd": 2461398.03511,
+      "magnitude": 10.262,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.023",
+      "observer_code": "SRIC",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:51:09Z",
+      "jd": 2461398.03553,
+      "magnitude": 9.345,
+      "fainter_than": false,
+      "band_code": "4",
+      "band_name": "Cousins R",
+      "uncertainty": "0.037",
+      "observer_code": "SRIC",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:51:40Z",
+      "jd": 2461398.03588,
+      "magnitude": 7.825,
+      "fainter_than": false,
+      "band_code": "5",
+      "band_name": "Cousins I",
+      "uncertainty": "0.042",
+      "observer_code": "SRIC",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:52:52Z",
+      "jd": 2461398.03672,
+      "magnitude": 12.749,
+      "fainter_than": false,
+      "band_code": "40",
+      "band_name": "code 40",
+      "uncertainty": "0.036",
+      "observer_code": "SRIC",
       "obstype": "2"
     },
     {
