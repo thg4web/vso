@@ -1,22 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-23T10:13:01Z",
+  "exported_at": "2026-12-23T16:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-22T10:13:01Z",
-  "window_end_utc": "2026-12-23T10:13:01Z",
-  "count": 4,
+  "window_start_utc": "2026-12-22T16:13:01Z",
+  "window_end_utc": "2026-12-23T16:13:01Z",
+  "count": 8,
   "observations": [
-    {
-      "date_utc": "2026-12-22T11:30:00Z",
-      "jd": 2461396.979167,
-      "magnitude": 10.5,
-      "fainter_than": false,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "SLH",
-      "obstype": "1"
-    },
     {
       "date_utc": "2026-12-23T05:32:00Z",
       "jd": 2461397.730556,
@@ -49,6 +38,61 @@
       "uncertainty": "0.01",
       "observer_code": "DFS",
       "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T11:37:52Z",
+      "jd": 2461397.98463,
+      "magnitude": 9.995,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.005",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T11:38:43Z",
+      "jd": 2461397.98523,
+      "magnitude": 9.983,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.005",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:24:03Z",
+      "jd": 2461398.01671,
+      "magnitude": 9.93,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.004",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:24:59Z",
+      "jd": 2461398.01735,
+      "magnitude": 9.933,
+      "fainter_than": false,
+      "band_code": "8",
+      "band_name": "Unfiltered (V zeropoint)",
+      "uncertainty": "0.003",
+      "observer_code": "SKA",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-23T12:54:59Z",
+      "jd": 2461398.038194,
+      "magnitude": 10.7,
+      "fainter_than": false,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "BALQ",
+      "obstype": "1"
     }
   ]
 }
