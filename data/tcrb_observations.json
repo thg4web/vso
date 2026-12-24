@@ -4254,15 +4254,15 @@
     "citation": "American Association of Variable Star Observers (AAVSO). (2026). AAVSO International Database."
   },
   "schema_version": 2,
-  "fetched_at": "2026-12-24T04:13:01Z",
+  "fetched_at": "2026-12-24T10:13:01Z",
   "current": {
-    "computed_at": "2026-12-24T04:13:01Z",
-    "value": 10.257,
+    "computed_at": "2026-12-24T10:13:01Z",
+    "value": 10.111,
     "band": "V",
     "mode": "trailing_24h",
     "window_hours": 24,
-    "n_obs": 6,
-    "n_observers": 3,
+    "n_obs": 5,
+    "n_observers": 2,
     "newest_obs_utc": "2026-12-23T12:50:33Z"
   },
   "nova": {
