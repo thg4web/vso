@@ -4345,9 +4345,9 @@
     "citation": "American Association of Variable Star Observers (AAVSO). (2026). AAVSO International Database."
   },
   "schema_version": 2,
-  "fetched_at": "2026-12-29T02:06:50Z",
+  "fetched_at": "2026-12-29T04:13:01Z",
   "current": {
-    "computed_at": "2026-12-29T02:06:50Z",
+    "computed_at": "2026-12-29T04:13:01Z",
     "value": 10.522,
     "band": "V",
     "mode": "trailing_24h",
