@@ -1,5 +1,4 @@
 date_utc,jd,magnitude,fainter_than,band_code,band_name,uncertainty,observer_code,obstype
-2026-12-28T06:09:00Z,2461402.75625,10.8,False,0,Visual,,LEDE,1
 2026-12-28T10:32:13Z,2461402.93904097,10.3275,False,2,Johnson V,0.0003,WGR,2
 2026-12-28T10:33:38Z,2461402.94003449,10.3571,False,2,Johnson V,0.0003,WGR,2
 2026-12-28T10:34:49Z,2461402.94084815,10.3475,False,2,Johnson V,0.0003,WGR,2
@@ -101,3 +100,5 @@ date_utc,jd,magnitude,fainter_than,band_code,band_name,uncertainty,observer_code
 2026-12-28T13:41:46Z,2461403.070679,10.2453,False,51,Tri-Color Green,0.0136,KMI,6
 2026-12-28T13:42:41Z,2461403.07131,10.2557,False,51,Tri-Color Green,0.0136,KMI,6
 2026-12-28T13:43:30Z,2461403.071877,10.2517,False,51,Tri-Color Green,0.0117,KMI,6
+2026-12-29T06:13:43Z,2461403.759537,10.255,False,2,Johnson V,0.012,DFS,2
+2026-12-29T06:14:20Z,2461403.759965,11.472,False,3,Johnson B,0.009,DFS,2
