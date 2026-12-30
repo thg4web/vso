@@ -1,10 +1,10 @@
 {
   "star": "T CrB",
-  "exported_at": "2026-12-29T22:13:01Z",
+  "exported_at": "2026-12-30T04:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-28T22:13:01Z",
-  "window_end_utc": "2026-12-29T22:13:01Z",
-  "count": 20,
+  "window_start_utc": "2026-12-29T04:13:01Z",
+  "window_end_utc": "2026-12-30T04:13:01Z",
+  "count": 29,
   "observations": [
     {
       "date_utc": "2026-12-29T05:34:15Z",
@@ -106,6 +106,39 @@
       "obstype": "2"
     },
     {
+      "date_utc": "2026-12-29T06:08:04Z",
+      "jd": 2461403.75561,
+      "magnitude": 10.3,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0323",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:08:27Z",
+      "jd": 2461403.75587,
+      "magnitude": 11.728,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0506",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:08:51Z",
+      "jd": 2461403.75615,
+      "magnitude": 9.455,
+      "fainter_than": false,
+      "band_code": "4",
+      "band_name": "Cousins R",
+      "uncertainty": "0.0282",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
       "date_utc": "2026-12-29T06:13:43Z",
       "jd": 2461403.759537,
       "magnitude": 10.255,
@@ -125,6 +158,72 @@
       "band_name": "Johnson B",
       "uncertainty": "0.009",
       "observer_code": "DFS",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:24:34Z",
+      "jd": 2461403.76707,
+      "magnitude": 10.295,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0324",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:24:58Z",
+      "jd": 2461403.76734,
+      "magnitude": 11.728,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.035",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:25:22Z",
+      "jd": 2461403.76762,
+      "magnitude": 9.446,
+      "fainter_than": false,
+      "band_code": "4",
+      "band_name": "Cousins R",
+      "uncertainty": "0.0408",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:41:05Z",
+      "jd": 2461403.77854,
+      "magnitude": 10.292,
+      "fainter_than": false,
+      "band_code": "2",
+      "band_name": "Johnson V",
+      "uncertainty": "0.0328",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:41:28Z",
+      "jd": 2461403.7788,
+      "magnitude": 11.738,
+      "fainter_than": false,
+      "band_code": "3",
+      "band_name": "Johnson B",
+      "uncertainty": "0.0413",
+      "observer_code": "CDZ",
+      "obstype": "2"
+    },
+    {
+      "date_utc": "2026-12-29T06:41:52Z",
+      "jd": 2461403.77908,
+      "magnitude": 9.449,
+      "fainter_than": false,
+      "band_code": "4",
+      "band_name": "Cousins R",
+      "uncertainty": "0.0386",
+      "observer_code": "CDZ",
       "obstype": "2"
     },
     {
