@@ -1,5 +1,4 @@
 date_utc,jd,magnitude,fainter_than,band_code,band_name,uncertainty,observer_code,obstype
-2026-12-30T01:18:06Z,2461404.55424,7.1,True,51,Tri-Color Green,0.08,OAR,2
 2026-12-30T06:09:59Z,2461404.756944,10.7,False,0,Visual,,LEDE,1
 2026-12-30T11:12:51Z,2461404.96726,9.932,False,8,Unfiltered (V zeropoint),0.003,SKA,2
 2026-12-30T11:13:40Z,2461404.96783,9.944,False,8,Unfiltered (V zeropoint),0.003,SKA,2
