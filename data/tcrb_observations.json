@@ -4377,17 +4377,24 @@
     },
     {
       "date": "2026-12-31",
-      "mag": 11.674,
+      "mag": 11.684,
       "band": "B",
-      "n": 3,
+      "n": 6,
+      "observers": 2
+    },
+    {
+      "date": "2026-12-31",
+      "mag": 10.193,
+      "band": "TG",
+      "n": 591,
       "observers": 1
     },
     {
       "date": "2026-12-31",
-      "mag": 10.127,
+      "mag": 10.287,
       "band": "V",
-      "n": 5,
-      "observers": 2
+      "n": 8,
+      "observers": 3
     },
     {
       "date": "2026-12-31",
@@ -4415,15 +4422,15 @@
     "citation": "American Association of Variable Star Observers (AAVSO). (2026). AAVSO International Database."
   },
   "schema_version": 2,
-  "fetched_at": "2026-12-31T16:13:01Z",
+  "fetched_at": "2026-12-31T22:13:01Z",
   "current": {
-    "computed_at": "2026-12-31T16:13:01Z",
-    "value": 10.127,
+    "computed_at": "2026-12-31T22:13:01Z",
+    "value": 10.287,
     "band": "V",
     "mode": "trailing_24h",
     "window_hours": 24,
-    "n_obs": 5,
-    "n_observers": 2,
+    "n_obs": 8,
+    "n_observers": 3,
     "newest_obs_utc": "2026-12-31T12:33:40Z"
   },
   "nova": {
