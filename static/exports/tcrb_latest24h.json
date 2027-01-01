@@ -1,143 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2027-01-01T10:13:01Z",
+  "exported_at": "2027-01-01T16:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-31T10:13:01Z",
-  "window_end_utc": "2027-01-01T10:13:01Z",
-  "count": 13,
+  "window_start_utc": "2026-12-31T16:13:01Z",
+  "window_end_utc": "2027-01-01T16:13:01Z",
+  "count": 2,
   "observations": [
-    {
-      "date_utc": "2026-12-31T10:20:22Z",
-      "jd": 2461405.93081852,
-      "magnitude": 10.3069,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0004",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:21:50Z",
-      "jd": 2461405.93183679,
-      "magnitude": 10.3452,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0004",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:23:03Z",
-      "jd": 2461405.9326809,
-      "magnitude": 10.2339,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0004",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:24:25Z",
-      "jd": 2461405.9336339,
-      "magnitude": 11.6605,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.0018",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:25:51Z",
-      "jd": 2461405.93462927,
-      "magnitude": 11.6195,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.0018",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:27:04Z",
-      "jd": 2461405.93546377,
-      "magnitude": 11.742,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.002",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:33:10Z",
-      "jd": 2461405.93970081,
-      "magnitude": 12.2342,
-      "fainter_than": false,
-      "band_code": "40",
-      "band_name": "code 40",
-      "uncertainty": "0.0097",
-      "observer_code": "WGR",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T11:42:59Z",
-      "jd": 2461405.988194,
-      "magnitude": 5.0,
-      "fainter_than": true,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "TRIB",
-      "obstype": "1"
-    },
-    {
-      "date_utc": "2026-12-31T12:09:00Z",
-      "jd": 2461406.00625,
-      "magnitude": 10.8,
-      "fainter_than": false,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "BALQ",
-      "obstype": "1"
-    },
-    {
-      "date_utc": "2026-12-31T12:32:54Z",
-      "jd": 2461406.02285,
-      "magnitude": 9.957,
-      "fainter_than": false,
-      "band_code": "8",
-      "band_name": "Unfiltered (V zeropoint)",
-      "uncertainty": "0.002",
-      "observer_code": "SKA",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T12:33:40Z",
-      "jd": 2461406.02338,
-      "magnitude": 9.96,
-      "fainter_than": false,
-      "band_code": "8",
-      "band_name": "Unfiltered (V zeropoint)",
-      "uncertainty": "0.002",
-      "observer_code": "SKA",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T12:37:44Z",
-      "jd": 2461406.026215,
-      "magnitude": 10.1,
-      "fainter_than": false,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "SBRE",
-      "obstype": "1"
-    },
     {
       "date_utc": "2027-01-01T09:02:00Z",
       "jd": 2461406.876389,
@@ -147,6 +15,17 @@
       "band_name": "Visual",
       "uncertainty": null,
       "observer_code": "TRIB",
+      "obstype": "1"
+    },
+    {
+      "date_utc": "2027-01-01T12:04:00Z",
+      "jd": 2461407.002778,
+      "magnitude": 10.6,
+      "fainter_than": false,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "BALQ",
       "obstype": "1"
     }
   ]
