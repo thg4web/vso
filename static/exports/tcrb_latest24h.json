@@ -1,132 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2027-01-01T04:13:01Z",
+  "exported_at": "2027-01-01T10:13:01Z",
   "window_hours": 24,
-  "window_start_utc": "2026-12-31T04:13:01Z",
-  "window_end_utc": "2027-01-01T04:13:01Z",
-  "count": 23,
+  "window_start_utc": "2026-12-31T10:13:01Z",
+  "window_end_utc": "2027-01-01T10:13:01Z",
+  "count": 13,
   "observations": [
-    {
-      "date_utc": "2026-12-31T06:19:33Z",
-      "jd": 2461405.76358,
-      "magnitude": 10.292,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0324",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:19:55Z",
-      "jd": 2461405.76384,
-      "magnitude": 11.707,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.064",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:20:19Z",
-      "jd": 2461405.76412,
-      "magnitude": 9.393,
-      "fainter_than": false,
-      "band_code": "4",
-      "band_name": "Cousins R",
-      "uncertainty": "0.0502",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:32:45Z",
-      "jd": 2461405.77275,
-      "magnitude": 10.277,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0279",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:33:08Z",
-      "jd": 2461405.77301,
-      "magnitude": 11.673,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.0355",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:33:32Z",
-      "jd": 2461405.77329,
-      "magnitude": 9.391,
-      "fainter_than": false,
-      "band_code": "4",
-      "band_name": "Cousins R",
-      "uncertainty": "0.0279",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:45:57Z",
-      "jd": 2461405.78192,
-      "magnitude": 10.292,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.0169",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:46:20Z",
-      "jd": 2461405.78218,
-      "magnitude": 11.699,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.0339",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T06:46:44Z",
-      "jd": 2461405.78246,
-      "magnitude": 9.402,
-      "fainter_than": false,
-      "band_code": "4",
-      "band_name": "Cousins R",
-      "uncertainty": "0.0306",
-      "observer_code": "CDZ",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:08:03Z",
-      "jd": 2461405.922257,
-      "magnitude": 11.744,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.009",
-      "observer_code": "FPIA",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2026-12-31T10:10:01Z",
-      "jd": 2461405.923634,
-      "magnitude": 10.302,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.008",
-      "observer_code": "FPIA",
-      "obstype": "2"
-    },
     {
       "date_utc": "2026-12-31T10:20:22Z",
       "jd": 2461405.93081852,
@@ -257,6 +136,17 @@
       "band_name": "Visual",
       "uncertainty": null,
       "observer_code": "SBRE",
+      "obstype": "1"
+    },
+    {
+      "date_utc": "2027-01-01T09:02:00Z",
+      "jd": 2461406.876389,
+      "magnitude": 5.8,
+      "fainter_than": true,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "TRIB",
       "obstype": "1"
     }
   ]
