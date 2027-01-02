@@ -1,77 +1,11 @@
 {
   "star": "T CrB",
-  "exported_at": "2027-01-02T04:13:01Z",
+  "exported_at": "2027-01-02T10:13:02Z",
   "window_hours": 24,
-  "window_start_utc": "2027-01-01T04:13:01Z",
-  "window_end_utc": "2027-01-02T04:13:01Z",
-  "count": 78,
+  "window_start_utc": "2027-01-01T10:13:02Z",
+  "window_end_utc": "2027-01-02T10:13:02Z",
+  "count": 74,
   "observations": [
-    {
-      "date_utc": "2027-01-01T05:28:01Z",
-      "jd": 2461406.7278,
-      "magnitude": 10.38,
-      "fainter_than": false,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "DPV",
-      "obstype": "1"
-    },
-    {
-      "date_utc": "2027-01-01T05:28:01Z",
-      "jd": 2461406.7278,
-      "magnitude": 10.38,
-      "fainter_than": false,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "DPV",
-      "obstype": "1"
-    },
-    {
-      "date_utc": "2027-01-01T06:13:36Z",
-      "jd": 2461406.759456,
-      "magnitude": 10.258,
-      "fainter_than": false,
-      "band_code": "2",
-      "band_name": "Johnson V",
-      "uncertainty": "0.006",
-      "observer_code": "DFS",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2027-01-01T06:14:13Z",
-      "jd": 2461406.759884,
-      "magnitude": 11.557,
-      "fainter_than": false,
-      "band_code": "3",
-      "band_name": "Johnson B",
-      "uncertainty": "0.009",
-      "observer_code": "DFS",
-      "obstype": "2"
-    },
-    {
-      "date_utc": "2027-01-01T09:02:00Z",
-      "jd": 2461406.876389,
-      "magnitude": 5.8,
-      "fainter_than": true,
-      "band_code": "0",
-      "band_name": "Visual",
-      "uncertainty": null,
-      "observer_code": "TRIB",
-      "obstype": "1"
-    },
-    {
-      "date_utc": "2027-01-01T10:12:25Z",
-      "jd": 2461406.9253,
-      "magnitude": 10.206,
-      "fainter_than": false,
-      "band_code": "51",
-      "band_name": "Tri-Color Green",
-      "uncertainty": "0.0177",
-      "observer_code": "HBB",
-      "obstype": "6"
-    },
     {
       "date_utc": "2027-01-01T10:13:27Z",
       "jd": 2461406.92601,
@@ -863,6 +797,28 @@
       "uncertainty": "0.1",
       "observer_code": "CNOC",
       "obstype": "6"
+    },
+    {
+      "date_utc": "2027-01-02T04:05:00Z",
+      "jd": 2461407.670139,
+      "magnitude": 7.9,
+      "fainter_than": true,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "GKI",
+      "obstype": "1"
+    },
+    {
+      "date_utc": "2027-01-02T06:38:00Z",
+      "jd": 2461407.776389,
+      "magnitude": 10.6,
+      "fainter_than": false,
+      "band_code": "0",
+      "band_name": "Visual",
+      "uncertainty": null,
+      "observer_code": "LEDE",
+      "obstype": "1"
     }
   ]
 }
